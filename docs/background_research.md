@@ -1,7 +1,10 @@
 # Background Research
 
-This document collects references, inspirations, and datasets that inform the ASTF project.  
-It provides a reproducible backbone: each formula array or subsystem is tied to existing scientific literature, data sources, or prior experimental works.
+ASTF (Applied Scientific & Theoretical Frameworks) is an umbrella project combining  
+formula arrays, server stacks, and visualization engines. This document records the  
+scientific references, inspirations, and datasets that underpin each module.  
+It ensures reproducibility, attribution, and continuity across both technical  
+and artistic components.
 
 ---
 
